@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "nano-skill"
+version = "0.1.0"
+description = "External AI worker registry for nano-eco — hire Claude Code, Gemini, Codex, Ollama as specialist contractors."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+nano-skill = "nano_skill.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nano_skill*"]
